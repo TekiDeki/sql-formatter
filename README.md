@@ -4,7 +4,7 @@ Format and validate SQL queries locally - no upload, no server.
 
 Or visit the live version: https://tekideki.github.io/sql-formatter/
 
-Source: https://github.com/TekiDeki/SQL-Formatter
+Source: https://github.com/TekiDeki/sql-formatter
 
 ## Features
 
